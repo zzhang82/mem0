@@ -12,7 +12,7 @@ make lint                 # ruff check
 make format               # ruff format
 make sort                 # isort mem0/
 make test                 # pytest tests/
-make test-py-3.9          # pin a Python version (3.9 through 3.12)
+make test-py-3.10         # pin a Python version (3.10 through 3.12)
 make install_all          # optional deps; run before the full test suite
 make build                # hatch build
 ```

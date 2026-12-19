@@ -12,7 +12,7 @@ pnpm run test:unit          # jest --coverage
 pnpm run test:integration   # jest, needs MEM0_API_KEY
 pnpm run test:ci            # jest --coverage --ci
 pnpm run test:watch
-pnpm run typecheck          # tsc --noEmit
+pnpm exec tsc --noEmit      # type-check (no `typecheck` script in package.json)
 ```
 
 pnpm only. Never npm, never yarn.
@@ -27,7 +27,7 @@ pnpm only. Never npm, never yarn.
 - ES module `import` syntax only. Never `require()`.
 - Source files are `snake_case.ts`, tests are `<module>.test.ts`.
 
-Run `pnpm run typecheck` after every change.
+Run `pnpm exec tsc --noEmit` after every change.
 
 ## Layout
 

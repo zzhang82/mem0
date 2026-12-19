@@ -7,7 +7,7 @@ pytest suite for the `mem0/` package.
 ```bash
 make install_all    # optional deps; several tests need them
 make test           # pytest tests/
-make test-py-3.9    # pin a Python version (3.9 through 3.12)
+make test-py-3.10   # pin a Python version (3.10 through 3.12)
 
 pytest tests/llms/test_openai.py::test_generate_response   # single test
 ```
